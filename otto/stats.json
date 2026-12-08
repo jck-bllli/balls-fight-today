@@ -1,20 +1,20 @@
 {
- "median_views": 10342.5,
+ "median_views": 10395.5,
  "styles": [
   {
    "style": "grower__steady",
    "posts": 1,
-   "median_views": 86315,
-   "avg_outlier": 8.35,
-   "median_eng_rate": 0.0094,
+   "median_views": 88585,
+   "avg_outlier": 8.52,
+   "median_eng_rate": 0.0093,
    "shares": 2,
-   "saves": 13
+   "saves": 12
   },
   {
    "style": "speedup__steady",
    "posts": 1,
-   "median_views": 27985,
-   "avg_outlier": 2.71,
+   "median_views": 27997,
+   "avg_outlier": 2.69,
    "median_eng_rate": 0.0087,
    "shares": 10,
    "saves": 9
@@ -22,17 +22,17 @@
   {
    "style": "fifth__sizehit",
    "posts": 1,
-   "median_views": 15627,
+   "median_views": 15662,
    "avg_outlier": 1.51,
-   "median_eng_rate": 0.0083,
+   "median_eng_rate": 0.0082,
    "shares": 0,
    "saves": 5
   },
   {
    "style": "chaos__steady_fast",
    "posts": 1,
-   "median_views": 14135,
-   "avg_outlier": 1.37,
+   "median_views": 14166,
+   "avg_outlier": 1.36,
    "median_eng_rate": 0.0098,
    "shares": 1,
    "saves": 4
@@ -40,36 +40,36 @@
   {
    "style": "steady_fast__superbouncy",
    "posts": 1,
-   "median_views": 6550,
-   "avg_outlier": 0.63,
-   "median_eng_rate": 0.009,
+   "median_views": 6625,
+   "avg_outlier": 0.64,
+   "median_eng_rate": 0.0088,
    "shares": 0,
    "saves": 1
   },
   {
    "style": "steady__walls",
    "posts": 1,
-   "median_views": 4083,
+   "median_views": 4104,
    "avg_outlier": 0.39,
-   "median_eng_rate": 0.0135,
+   "median_eng_rate": 0.0134,
    "shares": 2,
    "saves": 1
   },
   {
    "style": "prime__steady_fast",
    "posts": 1,
-   "median_views": 3680,
+   "median_views": 3700,
    "avg_outlier": 0.36,
-   "median_eng_rate": 0.0077,
+   "median_eng_rate": 0.0076,
    "shares": 0,
    "saves": 0
   },
   {
    "style": "gambler__steady",
    "posts": 1,
-   "median_views": 2638,
+   "median_views": 2686,
    "avg_outlier": 0.26,
-   "median_eng_rate": 0.0133,
+   "median_eng_rate": 0.0131,
    "shares": 5,
    "saves": 0
   }
@@ -80,14 +80,14 @@
    "style": "speedup__steady",
    "permalink": "https://www.instagram.com/reel/Df35Nbfgppk/",
    "posted_at": "2026-11-18T06:46:50Z",
-   "views": 27985,
+   "views": 27997,
    "reach": 20831,
    "likes": 159,
    "comments": 2,
    "shares": 10,
    "saved": 9,
    "total_interactions": 182,
-   "outlier": 2.71,
+   "outlier": 2.69,
    "eng_rate": 0.0087
   },
   {
@@ -95,44 +95,44 @@
    "style": "grower__steady",
    "permalink": "https://www.instagram.com/reel/Df61YlbAlLf/",
    "posted_at": "2026-11-19T10:11:18Z",
-   "views": 86315,
-   "reach": 60904,
-   "likes": 550,
+   "views": 88585,
+   "reach": 62870,
+   "likes": 563,
    "comments": 4,
    "shares": 2,
-   "saved": 13,
-   "total_interactions": 575,
-   "outlier": 8.35,
-   "eng_rate": 0.0094
+   "saved": 12,
+   "total_interactions": 587,
+   "outlier": 8.52,
+   "eng_rate": 0.0093
   },
   {
    "id": "ball_0003",
    "style": "steady__walls",
    "permalink": "https://www.instagram.com/reel/Df8OGlmE01p/",
    "posted_at": "2026-11-19T23:06:33Z",
-   "views": 4083,
-   "reach": 3334,
+   "views": 4104,
+   "reach": 3365,
    "likes": 42,
    "comments": 0,
    "shares": 2,
    "saved": 1,
    "total_interactions": 45,
    "outlier": 0.39,
-   "eng_rate": 0.0135
+   "eng_rate": 0.0134
   },
   {
    "id": "ball_0004",
    "style": "chaos__steady_fast",
    "permalink": "https://www.instagram.com/reel/Df8vlXZCX_A/",
    "posted_at": "2026-11-20T03:59:04Z",
-   "views": 14135,
-   "reach": 10704,
+   "views": 14166,
+   "reach": 10731,
    "likes": 99,
    "comments": 1,
    "shares": 1,
    "saved": 4,
    "total_interactions": 105,
-   "outlier": 1.37,
+   "outlier": 1.36,
    "eng_rate": 0.0098
   },
   {
@@ -140,60 +140,60 @@
    "style": "fifth__sizehit",
    "permalink": "https://www.instagram.com/reel/Df-wPKVExW0/",
    "posted_at": "2026-11-20T22:43:14Z",
-   "views": 15627,
-   "reach": 11977,
-   "likes": 94,
+   "views": 15662,
+   "reach": 12014,
+   "likes": 93,
    "comments": 0,
    "shares": 0,
    "saved": 5,
-   "total_interactions": 99,
+   "total_interactions": 98,
    "outlier": 1.51,
-   "eng_rate": 0.0083
+   "eng_rate": 0.0082
   },
   {
    "id": "ball_0006",
    "style": "prime__steady_fast",
    "permalink": "https://www.instagram.com/reel/Df_UUleCeRE/",
    "posted_at": "2026-11-21T03:58:33Z",
-   "views": 3680,
-   "reach": 3122,
+   "views": 3700,
+   "reach": 3150,
    "likes": 24,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 24,
    "outlier": 0.36,
-   "eng_rate": 0.0077
+   "eng_rate": 0.0076
   },
   {
    "id": "ball_0007",
    "style": "steady_fast__superbouncy",
    "permalink": "https://www.instagram.com/reel/DgBODFEJUUc/",
    "posted_at": "2026-11-21T21:42:14Z",
-   "views": 6550,
-   "reach": 4913,
+   "views": 6625,
+   "reach": 4980,
    "likes": 43,
    "comments": 0,
    "shares": 0,
    "saved": 1,
    "total_interactions": 44,
-   "outlier": 0.63,
-   "eng_rate": 0.009
+   "outlier": 0.64,
+   "eng_rate": 0.0088
   },
   {
    "id": "ball_0008",
    "style": "gambler__steady",
    "permalink": "https://www.instagram.com/reel/DgBzgQWD8AA/",
    "posted_at": "2026-11-22T03:09:31Z",
-   "views": 2638,
-   "reach": 1956,
+   "views": 2686,
+   "reach": 1985,
    "likes": 20,
    "comments": 1,
    "shares": 5,
    "saved": 0,
    "total_interactions": 26,
    "outlier": 0.26,
-   "eng_rate": 0.0133
+   "eng_rate": 0.0131
   }
  ]
 }
